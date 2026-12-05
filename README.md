@@ -35,6 +35,8 @@ I am a third-year Computer Engineering student at Istanbul Topkapi University, w
 | **RoomReady AI** | VLM-based visual inspection and room readiness assessment with Python, OpenCV and FastAPI. In development. |
 | [SahaAnaliz](https://github.com/yusa447/SahaAnaliz) | Machine learning project exploring football match prediction using historical team form. |
 | [Battery Monitor](https://github.com/yusa447/battery-monitor) | ESP32-based battery monitoring and web interface project. |
+| [Burger House](https://github.com/yusa447/burger_house) | Flutter and SQLite mobile ordering application with a demo admin panel. |
+| [CikWick Portfolio](https://github.com/yusa447/CikWick-Portfolio) | Unity 6 learning project with personal camera improvements, bug fixes and gameplay demo. |
 | **TopkapıGate — TEKNOFEST 2026** | AI accelerator development in SystemVerilog, INT8 arithmetic and hardware verification. |
 
 ## Highlights
